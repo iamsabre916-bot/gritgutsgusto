@@ -43,6 +43,34 @@
   </div>
 </header>
 <main id="main">
+<aside class="greeting" id="long-weekend" aria-label="Long weekend greeting" hidden>
+  <!-- Long weekend greeting, 25 to 27 December 2026. Hides itself from Monday 28 December, Malaysia time. Safe to delete after that. -->
+  <style>
+    .greeting { background: #fdf6ea; border-bottom: 3px solid var(--maroon); }
+    .greeting[hidden] { display: none; }
+    .greeting .wrap { display: grid; grid-template-columns: 1fr minmax(0, 560px); gap: 40px; align-items: center; }
+    .greeting-text { padding: 18px 0; }
+    .greeting-title { font-family: var(--serif); font-weight: 700; font-size: clamp(1.4rem, 2.6vw, 1.8rem); line-height: 1.2; color: var(--maroon); margin: 0 0 6px; }
+    .greeting-text p:last-child { margin: 0; line-height: 1.5; }
+    .greeting img { width: 100%; height: auto; align-self: end; margin-top: 12px; }
+    @media (max-width: 900px) {
+      .greeting .wrap { grid-template-columns: 1fr; gap: 0; }
+      .greeting-text { padding: 16px 0 0; }
+      .greeting img { max-width: 560px; margin-inline: auto; }
+    }
+  </style>
+  <div class="wrap">
+    <div class="greeting-text">
+      <p class="greeting-title">Happy long weekend, Malaysia</p>
+      <p>Three days off, and everyone is on the same highway. Drive safe, and have something sweet when you get there.</p>
+    </div>
+    <img src="assets/img/long-weekend-banner.webp" alt="Line drawing of cars on a highway with desserts on their roofs, beside a road sign that reads: Dessert 2 km, ETA 2 hours" width="1385" height="384">
+  </div>
+</aside>
+<script>
+  if (Date.now() < Date.parse('2026-12-28T00:00:00+08:00')) document.getElementById('long-weekend').hidden = false;
+</script>
+
 <section class="hero">
   <div class="wrap">
     <div>
