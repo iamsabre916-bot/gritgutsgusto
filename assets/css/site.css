@@ -344,3 +344,15 @@ details[open] summary { border-bottom: 1px solid var(--line); }
 .links-btn-wa:hover { background: #1f8f4e; color: #fff; }
 .links-home { margin-top: 20px; font-size: 0.9rem; }
 .links-home a { color: var(--maroon); }
+
+/* Home: features by leadership pages */
+.features { display: grid; grid-template-columns: 0.75fr 1.25fr; gap: 56px; align-items: center; }
+.feature-posters { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.feature-posters figure { margin: 0; }
+.feature-posters a { display: block; border: 1px solid var(--line); transition: border-color 0.15s ease; }
+.feature-posters a:hover { border-color: var(--gold); }
+.feature-posters img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+.feature-posters figcaption { margin-top: 12px; font-size: 0.9rem; color: var(--muted); }
+.feature-posters figcaption strong { display: block; color: var(--maroon); font-family: var(--serif); font-size: 1.08rem; }
+@media (max-width: 900px) { .features { grid-template-columns: 1fr; gap: 32px; } }
+@media (max-width: 520px) { .feature-posters { gap: 14px; } }
